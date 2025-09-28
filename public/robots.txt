@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://localhost:5173/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
